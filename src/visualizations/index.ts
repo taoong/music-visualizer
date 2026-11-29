@@ -149,3 +149,4 @@ export { drawFoam, resetFoam, disposeFoam } from './foam';
 // turing is lazy-only (registry imports direct from './turing'); no barrel export here
 // mirrorcube is lazy-only (registry imports direct from './mirrorcube'); no barrel export here
 // morphe is lazy-only (registry imports direct from './morphe'); no barrel export here
+// corona is lazy-only (registry imports direct from './corona'); no barrel export here

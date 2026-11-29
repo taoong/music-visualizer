@@ -808,6 +808,10 @@ export const DEFAULT_CONFIG = {
   morpheSensitivity : 0.60, // mid amplitude sensitivity
   morpheFlow        : 0.45, // moderate orbit/lerp speed
   morphePolish      : 0.60, // slightly polished metal
+
+  coronaLoops  : 0.50, // 3–4 arcs per band by default
+  coronaHeight : 0.55, // moderate arc height sensitivity
+  coronaWarmth : 0.65, // warm amber-gold tone
 };
 
 // FFT and decay constants

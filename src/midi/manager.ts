@@ -508,6 +508,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   morpheSensitivity : 'morphe-sensitivity',
   morpheFlow        : 'morphe-flow',
   morphePolish      : 'morphe-polish',
+  coronaLoops  : 'corona-loops',
+  coronaHeight : 'corona-height',
+  coronaWarmth : 'corona-warmth',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

@@ -311,4 +311,5 @@ export const VIZ_REGISTRY: Record<VizMode, VizEntry> = {
   turing:           lazyViz(async () => { const { drawTuring: draw, resetTuring: reset, disposeTuring: dispose } = await import('./turing'); return { draw, reset, dispose }; }, 'F75', 'Turing'),
   mirrorcube:       lazyViz(async () => { const { drawMirrorCube: draw, resetMirrorCube: reset, disposeMirrorCube: dispose } = await import('./mirrorcube'); return { draw, reset, dispose }; }, 'F76', 'Mirror Room'),
   morphe:           lazyViz(async () => { const { drawMorphe: draw, resetMorphe: reset, disposeMorphe: dispose } = await import('./morphe'); return { draw, reset, dispose }; }, 'F77', 'Morphe'),
+  corona:           lazyViz(async () => { const { drawCorona: draw, resetCorona: reset, disposeCorona: dispose } = await import('./corona'); return { draw, reset, dispose }; }, 'F78', 'Corona'),
 };

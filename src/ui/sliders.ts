@@ -554,6 +554,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'morphe-sensitivity',   key: 'morpheSensitivity'  },
   { id: 'morphe-flow',          key: 'morpheFlow'         },
   { id: 'morphe-polish',        key: 'morphePolish'       },
+  { id: 'corona-loops',         key: 'coronaLoops'        },
+  { id: 'corona-height',        key: 'coronaHeight'       },
+  { id: 'corona-warmth',        key: 'coronaWarmth'       },
   ] as const;
 
   for (const { id, key } of configs) {
