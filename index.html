@@ -397,6 +397,7 @@
           <option value="mirrorcube">Mirror Room</option>
           <option value="morphe">Morphe</option>
           <option value="corona">Corona</option>
+          <option value="basalt">Basalt</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -5962,6 +5963,45 @@
               step="0.01"
               value="0.65"
               aria-label="Warmth — palette: 0=cool blue-white plasma, 1=warm amber-gold"
+            />
+          </div>
+        </div>
+
+        <div id="basalt-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="basalt-formation">Formation</label>
+            <input
+              type="range"
+              id="basalt-formation"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.50"
+              aria-label="Formation — column scale: 0=sparse wide gaps, 1=densely packed (structural)"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="basalt-heat">Heat</label>
+            <input
+              type="range"
+              id="basalt-heat"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.55"
+              aria-label="Heat — lava glow intensity and colour temperature"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="basalt-drift">Drift</label>
+            <input
+              type="range"
+              id="basalt-drift"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.40"
+              aria-label="Drift — camera orbit speed"
             />
           </div>
         </div>

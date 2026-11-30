@@ -511,6 +511,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   coronaLoops  : 'corona-loops',
   coronaHeight : 'corona-height',
   coronaWarmth : 'corona-warmth',
+
+  basaltFormation : 'basalt-formation',
+  basaltHeat      : 'basalt-heat',
+  basaltDrift     : 'basalt-drift',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

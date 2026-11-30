@@ -812,6 +812,10 @@ export const DEFAULT_CONFIG = {
   coronaLoops  : 0.50, // 3–4 arcs per band by default
   coronaHeight : 0.55, // moderate arc height sensitivity
   coronaWarmth : 0.65, // warm amber-gold tone
+
+  basaltFormation : 0.50, // mid-range column density
+  basaltHeat      : 0.55, // moderate lava glow
+  basaltDrift     : 0.40, // gentle camera orbit
 };
 
 // FFT and decay constants

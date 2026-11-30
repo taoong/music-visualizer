@@ -557,6 +557,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'corona-loops',         key: 'coronaLoops'        },
   { id: 'corona-height',        key: 'coronaHeight'       },
   { id: 'corona-warmth',        key: 'coronaWarmth'       },
+  { id: 'basalt-formation',     key: 'basaltFormation'    },
+  { id: 'basalt-heat',          key: 'basaltHeat'         },
+  { id: 'basalt-drift',         key: 'basaltDrift'        },
   ] as const;
 
   for (const { id, key } of configs) {
