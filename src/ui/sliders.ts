@@ -560,6 +560,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'basalt-formation',     key: 'basaltFormation'    },
   { id: 'basalt-heat',          key: 'basaltHeat'         },
   { id: 'basalt-drift',         key: 'basaltDrift'        },
+  { id: 'vanes-grid',           key: 'vanesGrid'          },
+  { id: 'vanes-magnetism',      key: 'vanesMagnetism'     },
+  { id: 'vanes-drift',          key: 'vanesDrift'         },
   ] as const;
 
   for (const { id, key } of configs) {

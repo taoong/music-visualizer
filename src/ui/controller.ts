@@ -368,6 +368,7 @@ const ALL_CONTROL_IDS = [
   'morphe-controls-group',
   'corona-controls-group',
   'basalt-controls-group',
+  'vane-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -542,6 +543,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   morphe:           { show: ['morphe-controls-group'] },
   corona:           { show: ['corona-controls-group'] },
   basalt:           { show: ['basalt-controls-group'] },
+  vane:             { show: ['vane-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

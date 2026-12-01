@@ -816,6 +816,9 @@ export const DEFAULT_CONFIG = {
   basaltFormation : 0.50, // mid-range column density
   basaltHeat      : 0.55, // moderate lava glow
   basaltDrift     : 0.40, // gentle camera orbit
+  vanesGrid      : 0.50,
+  vanesMagnetism : 0.45,
+  vanesDrift     : 0.40,
 };
 
 // FFT and decay constants

@@ -515,6 +515,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   basaltFormation : 'basalt-formation',
   basaltHeat      : 'basalt-heat',
   basaltDrift     : 'basalt-drift',
+  vanesGrid      : 'vanes-grid',
+  vanesMagnetism : 'vanes-magnetism',
+  vanesDrift     : 'vanes-drift',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

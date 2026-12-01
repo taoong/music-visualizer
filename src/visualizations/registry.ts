@@ -313,4 +313,5 @@ export const VIZ_REGISTRY: Record<VizMode, VizEntry> = {
   morphe:           lazyViz(async () => { const { drawMorphe: draw, resetMorphe: reset, disposeMorphe: dispose } = await import('./morphe'); return { draw, reset, dispose }; }, 'F77', 'Morphe'),
   corona:           lazyViz(async () => { const { drawCorona: draw, resetCorona: reset, disposeCorona: dispose } = await import('./corona'); return { draw, reset, dispose }; }, 'F78', 'Corona'),
   basalt:           lazyViz(async () => { const { drawBasalt: draw, resetBasalt: reset, disposeBasalt: dispose } = await import('./basalt'); return { draw, reset, dispose }; }, 'F79', 'Basalt'),
+  vane:             lazyViz(async () => { const { drawVane: draw, resetVane: reset, disposeVane: dispose } = await import('./vane'); return { draw, reset, dispose }; }, 'F80', 'Vane'),
 };
