@@ -819,6 +819,10 @@ export const DEFAULT_CONFIG = {
   vanesGrid      : 0.50,
   vanesMagnetism : 0.45,
   vanesDrift     : 0.40,
+  // Bas-Relief-specific
+  basReliefResolution : 0.50, // 0–1 → grid density 20–100 (structural)
+  basReliefDepth      : 0.50, // 0–1 → displacement amplitude 2–16 units
+  basReliefDecay      : 0.65, // 0–1 → height-field persistence 0.82–0.99
 };
 
 // FFT and decay constants

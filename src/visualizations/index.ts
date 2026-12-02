@@ -152,3 +152,4 @@ export { drawFoam, resetFoam, disposeFoam } from './foam';
 // corona is lazy-only (registry imports direct from './corona'); no barrel export here
 // basalt is lazy-only (registry imports direct from './basalt'); no barrel export here
 // vane is lazy-only (registry imports direct from './vane'); no barrel export here
+// basrelief is lazy-only (registry imports direct from './basrelief'); no barrel export here

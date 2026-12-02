@@ -518,6 +518,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   vanesGrid      : 'vanes-grid',
   vanesMagnetism : 'vanes-magnetism',
   vanesDrift     : 'vanes-drift',
+  basReliefResolution : 'bas-relief-resolution',
+  basReliefDepth      : 'bas-relief-depth',
+  basReliefDecay      : 'bas-relief-decay',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

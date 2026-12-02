@@ -399,6 +399,7 @@
           <option value="corona">Corona</option>
           <option value="basalt">Basalt</option>
           <option value="vane">Vane</option>
+          <option value="basrelief">Bas-Relief</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6042,6 +6043,45 @@
               step="0.01"
               value="0.40"
               aria-label="Drift — orbit and camera speed"
+            />
+          </div>
+        </div>
+
+        <div id="bas-relief-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="bas-relief-resolution">Resolution</label>
+            <input
+              type="range"
+              id="bas-relief-resolution"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.50"
+              aria-label="Resolution — terrain grid density (structural)"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="bas-relief-depth">Depth</label>
+            <input
+              type="range"
+              id="bas-relief-depth"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.50"
+              aria-label="Depth — displacement amplitude 2–16 units"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="bas-relief-decay">Decay</label>
+            <input
+              type="range"
+              id="bas-relief-decay"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.65"
+              aria-label="Decay — height-field persistence 0.82–0.99"
             />
           </div>
         </div>
