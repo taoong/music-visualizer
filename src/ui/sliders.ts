@@ -566,6 +566,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'bas-relief-resolution', key: 'basReliefResolution' },
   { id: 'bas-relief-depth',      key: 'basReliefDepth'      },
   { id: 'bas-relief-decay',      key: 'basReliefDecay'      },
+  { id: 'meridian-spread',   key: 'meridianSpread'   },
+  { id: 'meridian-spin',     key: 'meridianSpin'     },
+  { id: 'meridian-shimmer',  key: 'meridianShimmer'  },
   ] as const;
 
   for (const { id, key } of configs) {

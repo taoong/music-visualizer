@@ -521,6 +521,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   basReliefResolution : 'bas-relief-resolution',
   basReliefDepth      : 'bas-relief-depth',
   basReliefDecay      : 'bas-relief-decay',
+  meridianSpread  : 'meridian-spread',
+  meridianSpin    : 'meridian-spin',
+  meridianShimmer : 'meridian-shimmer',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

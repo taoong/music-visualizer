@@ -823,6 +823,10 @@ export const DEFAULT_CONFIG = {
   basReliefResolution : 0.50, // 0–1 → grid density 20–100 (structural)
   basReliefDepth      : 0.50, // 0–1 → displacement amplitude 2–16 units
   basReliefDecay      : 0.65, // 0–1 → height-field persistence 0.82–0.99
+  // Meridians-specific
+  meridianSpread  : 0.30, // 0–1 → ring spacing concentric→distributed (structural)
+  meridianSpin    : 0.50, // 0–1 → rotation speed scale
+  meridianShimmer : 0.25, // 0–1 → material polish matte silver→mirror chrome
 };
 
 // FFT and decay constants
