@@ -569,6 +569,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'meridian-spread',   key: 'meridianSpread'   },
   { id: 'meridian-spin',     key: 'meridianSpin'     },
   { id: 'meridian-shimmer',  key: 'meridianShimmer'  },
+  { id: 'cairn-height',      key: 'cairnHeight'      },
+  { id: 'cairn-sway',        key: 'cairnSway'        },
+  { id: 'cairn-warmth',      key: 'cairnWarmth'      },
   ] as const;
 
   for (const { id, key } of configs) {

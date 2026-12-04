@@ -524,6 +524,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   meridianSpread  : 'meridian-spread',
   meridianSpin    : 'meridian-spin',
   meridianShimmer : 'meridian-shimmer',
+  cairnHeight  : 'cairn-height',
+  cairnSway    : 'cairn-sway',
+  cairnWarmth  : 'cairn-warmth',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

@@ -827,6 +827,10 @@ export const DEFAULT_CONFIG = {
   meridianSpread  : 0.30, // 0–1 → ring spacing concentric→distributed (structural)
   meridianSpin    : 0.50, // 0–1 → rotation speed scale
   meridianShimmer : 0.25, // 0–1 → material polish matte silver→mirror chrome
+  // Cairn
+  cairnHeight  : 0.50, // 0–1 → stone aspect ratio flat discs→rounded pebbles (structural)
+  cairnSway    : 0.55, // 0–1 → lean amplitude and surface displacement intensity
+  cairnWarmth  : 0.60, // 0–1 → key light temperature cool daylight→warm amber
 };
 
 // FFT and decay constants

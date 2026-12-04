@@ -316,4 +316,5 @@ export const VIZ_REGISTRY: Record<VizMode, VizEntry> = {
   vane:             lazyViz(async () => { const { drawVane: draw, resetVane: reset, disposeVane: dispose } = await import('./vane'); return { draw, reset, dispose }; }, 'F80', 'Vane'),
   basrelief:        lazyViz(async () => { const { drawBasRelief: draw, resetBasRelief: reset, disposeBasRelief: dispose } = await import('./basrelief'); return { draw, reset, dispose }; }, 'F81', 'Bas-Relief'),
   meridians:        lazyViz(async () => { const { drawMeridians: draw, resetMeridians: reset, disposeMeridians: dispose } = await import('./meridians'); return { draw, reset, dispose }; }, 'F82', 'Meridians'),
+  cairn:            lazyViz(async () => { const { drawCairn: draw, resetCairn: reset, disposeCairn: dispose } = await import('./cairn'); return { draw, reset, dispose }; }, 'F83', 'Cairn'),
 };
