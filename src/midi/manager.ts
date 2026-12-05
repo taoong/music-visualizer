@@ -527,6 +527,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   cairnHeight  : 'cairn-height',
   cairnSway    : 'cairn-sway',
   cairnWarmth  : 'cairn-warmth',
+  tensegrityStages  : 'tensegrity-stages',
+  tensegrityTension : 'tensegrity-tension',
+  tensegrityDrift   : 'tensegrity-drift',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

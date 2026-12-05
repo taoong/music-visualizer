@@ -572,6 +572,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'cairn-height',      key: 'cairnHeight'      },
   { id: 'cairn-sway',        key: 'cairnSway'        },
   { id: 'cairn-warmth',      key: 'cairnWarmth'      },
+  { id: 'tensegrity-stages',  key: 'tensegrityStages'  },
+  { id: 'tensegrity-tension', key: 'tensegrityTension' },
+  { id: 'tensegrity-drift',   key: 'tensegrityDrift'   },
   ] as const;
 
   for (const { id, key } of configs) {

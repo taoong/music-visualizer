@@ -372,6 +372,7 @@ const ALL_CONTROL_IDS = [
   'bas-relief-controls-group',
   'meridians-controls-group',
   'cairn-controls-group',
+  'tensegrity-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -550,6 +551,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   basrelief:        { show: ['bas-relief-controls-group'] },
   meridians:        { show: ['meridians-controls-group'] },
   cairn:            { show: ['cairn-controls-group'] },
+  tensegrity:       { show: ['tensegrity-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

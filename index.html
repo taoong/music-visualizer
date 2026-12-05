@@ -402,6 +402,7 @@
           <option value="basrelief">Bas-Relief</option>
           <option value="meridians">Meridians</option>
           <option value="cairn">Cairn</option>
+          <option value="tensegrity">Tensegrity</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6162,6 +6163,45 @@
               step="0.01"
               value="0.60"
               aria-label="Warmth — key light temperature: 0=cool daylight, 1=warm amber"
+            />
+          </div>
+        </div>
+
+        <div id="tensegrity-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="tensegrity-stages">Stages</label>
+            <input
+              type="range"
+              id="tensegrity-stages"
+              min="0"
+              max="1"
+              step="0.01"
+              value="1.00"
+              aria-label="Stages — 3–7 stacked tensegrity prisms (structural: rebuilds geometry)"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="tensegrity-tension">Tension</label>
+            <input
+              type="range"
+              id="tensegrity-tension"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.50"
+              aria-label="Tension — audio amplitude sensitivity: how far stages expand under load"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="tensegrity-drift">Drift</label>
+            <input
+              type="range"
+              id="tensegrity-drift"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.45"
+              aria-label="Drift — camera orbit and key-light rotation speed"
             />
           </div>
         </div>

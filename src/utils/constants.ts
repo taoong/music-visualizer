@@ -831,6 +831,10 @@ export const DEFAULT_CONFIG = {
   cairnHeight  : 0.50, // 0–1 → stone aspect ratio flat discs→rounded pebbles (structural)
   cairnSway    : 0.55, // 0–1 → lean amplitude and surface displacement intensity
   cairnWarmth  : 0.60, // 0–1 → key light temperature cool daylight→warm amber
+  // Tensegrity defaults
+  tensegrityStages  : 1.00, // 0–1 → 3–7 stages; 1.0 = 7 (structural)
+  tensegrityTension : 0.50, // 0–1 → audio amplitude sensitivity
+  tensegrityDrift   : 0.45, // 0–1 → camera orbit speed
 };
 
 // FFT and decay constants
