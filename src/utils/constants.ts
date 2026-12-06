@@ -835,6 +835,11 @@ export const DEFAULT_CONFIG = {
   tensegrityStages  : 1.00, // 0–1 → 3–7 stages; 1.0 = 7 (structural)
   tensegrityTension : 0.50, // 0–1 → audio amplitude sensitivity
   tensegrityDrift   : 0.45, // 0–1 → camera orbit speed
+
+  // lucent
+  lucentFormation : 0.0,  // 0=corner Flavin installation
+  lucentWarmth    : 0.5,  // neutral white
+  lucentGlow      : 0.5,  // moderate bloom
 };
 
 // FFT and decay constants

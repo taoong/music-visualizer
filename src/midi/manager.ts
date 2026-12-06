@@ -530,6 +530,11 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   tensegrityStages  : 'tensegrity-stages',
   tensegrityTension : 'tensegrity-tension',
   tensegrityDrift   : 'tensegrity-drift',
+
+  // lucent
+  lucentFormation : 'lucent-formation',
+  lucentWarmth    : 'lucent-warmth',
+  lucentGlow      : 'lucent-glow',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

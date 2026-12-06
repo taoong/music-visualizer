@@ -156,3 +156,4 @@ export { drawFoam, resetFoam, disposeFoam } from './foam';
 // meridians is lazy-only (registry imports direct from './meridians'); no barrel export here
 // cairn is lazy-only (registry imports direct from './cairn'); no barrel export here
 // tensegrity is lazy-only (registry imports direct from './tensegrity'); no barrel export here
+// lucent is lazy-only (registry imports direct from './lucent'); no barrel export here

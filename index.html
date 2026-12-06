@@ -403,6 +403,7 @@
           <option value="meridians">Meridians</option>
           <option value="cairn">Cairn</option>
           <option value="tensegrity">Tensegrity</option>
+          <option value="lucent">Lucent</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6202,6 +6203,45 @@
               step="0.01"
               value="0.45"
               aria-label="Drift — camera orbit and key-light rotation speed"
+            />
+          </div>
+        </div>
+
+        <div id="lucent-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="lucent-formation">Formation</label>
+            <input
+              type="range"
+              id="lucent-formation"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.0"
+              aria-label="Formation — tube arrangement (structural): 0=corner Flavin installation, 0.5=diagonal fan, 1=horizontal grid"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="lucent-warmth">Warmth</label>
+            <input
+              type="range"
+              id="lucent-warmth"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.5"
+              aria-label="Warmth — palette temperature: 0=cool blue-white fluorescent, 1=warm amber"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="lucent-glow">Glow</label>
+            <input
+              type="range"
+              id="lucent-glow"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.5"
+              aria-label="Glow — bloom intensity and tube PointLight spread: 0=dim pinpoints, 1=full bloom halo"
             />
           </div>
         </div>

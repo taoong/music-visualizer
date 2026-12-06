@@ -575,6 +575,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'tensegrity-stages',  key: 'tensegrityStages'  },
   { id: 'tensegrity-tension', key: 'tensegrityTension' },
   { id: 'tensegrity-drift',   key: 'tensegrityDrift'   },
+  { id: 'lucent-formation',   key: 'lucentFormation'   },
+  { id: 'lucent-warmth',      key: 'lucentWarmth'      },
+  { id: 'lucent-glow',        key: 'lucentGlow'        },
   ] as const;
 
   for (const { id, key } of configs) {
