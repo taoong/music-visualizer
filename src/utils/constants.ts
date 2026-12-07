@@ -840,6 +840,11 @@ export const DEFAULT_CONFIG = {
   lucentFormation : 0.0,  // 0=corner Flavin installation
   lucentWarmth    : 0.5,  // neutral white
   lucentGlow      : 0.5,  // moderate bloom
+
+  // argent
+  argentArc    : 0.5,  // mid-spread arc
+  argentTilt   : 0.5,  // moderate tilt sensitivity
+  argentPolish : 0.6,  // slightly polished steel
 };
 
 // FFT and decay constants

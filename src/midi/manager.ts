@@ -535,6 +535,11 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   lucentFormation : 'lucent-formation',
   lucentWarmth    : 'lucent-warmth',
   lucentGlow      : 'lucent-glow',
+
+  // argent
+  argentArc    : 'argent-arc',
+  argentTilt   : 'argent-tilt',
+  argentPolish : 'argent-polish',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

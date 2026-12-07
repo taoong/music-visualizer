@@ -374,6 +374,7 @@ const ALL_CONTROL_IDS = [
   'cairn-controls-group',
   'tensegrity-controls-group',
   'lucent-controls-group',
+  'argent-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -554,6 +555,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   cairn:            { show: ['cairn-controls-group'] },
   tensegrity:       { show: ['tensegrity-controls-group'] },
   lucent:           { show: ['lucent-controls-group'] },
+  argent:           { show: ['argent-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

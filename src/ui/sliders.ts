@@ -578,6 +578,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'lucent-formation',   key: 'lucentFormation'   },
   { id: 'lucent-warmth',      key: 'lucentWarmth'      },
   { id: 'lucent-glow',        key: 'lucentGlow'        },
+  { id: 'argent-arc',         key: 'argentArc'         },
+  { id: 'argent-tilt',        key: 'argentTilt'        },
+  { id: 'argent-polish',      key: 'argentPolish'      },
   ] as const;
 
   for (const { id, key } of configs) {
