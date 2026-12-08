@@ -320,4 +320,5 @@ export const VIZ_REGISTRY: Record<VizMode, VizEntry> = {
   tensegrity:       lazyViz(async () => { const { drawTensegrity: draw, resetTensegrity: reset, disposeTensegrity: dispose } = await import('./tensegrity'); return { draw, reset, dispose }; }, 'F84', 'Tensegrity'),
   lucent:           lazyViz(async () => { const { drawLucent: draw, resetLucent: reset, disposeLucent: dispose } = await import('./lucent'); return { draw, reset, dispose }; }, 'F85', 'Lucent'),
   argent:           lazyViz(async () => { const { drawArgent: draw, resetArgent: reset, disposeArgent: dispose } = await import('./argent'); return { draw, reset, dispose }; }, 'F86', 'Argent'),
+  thrown:           lazyViz(async () => { const { drawThrown: draw, resetThrown: reset, disposeThrown: dispose } = await import('./thrown'); return { draw, reset, dispose }; }, 'F87', 'Thrown'),
 };

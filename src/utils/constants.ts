@@ -743,6 +743,9 @@ export const DEFAULT_CONFIG = {
   stacksCount:  0.3,  // → 7 boxes
   stacksDepth:  0.5,  // moderate extrusion amplitude
   stacksPatina: 0.2,  // smooth plaster
+  thrownProfile:    0.3,  // slightly toward vase
+  thrownPlasticity: 0.55, // moderate deformation
+  thrownShimmer:    0.2,  // mostly dark clay with hints of sheen
   plexusStrands: 0.5,  // → ~9 threads per band
   plexusSag:     0.4,  // moderate curvature
   plexusGlow:    0.55, // medium brightness

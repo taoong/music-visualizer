@@ -405,6 +405,7 @@
           <option value="tensegrity">Tensegrity</option>
           <option value="lucent">Lucent</option>
           <option value="argent">Argent</option>
+          <option value="thrown">Thrown</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -5373,6 +5374,45 @@
               step="0.01"
               value="0.2"
               aria-label="Patina — surface material: 0=smooth warm plaster, 1=rough cool concrete"
+            />
+          </div>
+        </div>
+
+        <div id="thrown-controls-group" class="controls-group hidden">
+          <div class="slider-group">
+            <label for="thrown-profile">Profile</label>
+            <input
+              type="range"
+              id="thrown-profile"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.3"
+              aria-label="Profile — structural vessel silhouette: 0=wide open bowl, 1=tall narrow vase"
+            />
+          </div>
+          <div class="slider-group">
+            <label for="thrown-plasticity">Plasticity</label>
+            <input
+              type="range"
+              id="thrown-plasticity"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.55"
+              aria-label="Plasticity — audio deformation amplitude: 0=subtle surface ripple, 1=dramatic belly swells"
+            />
+          </div>
+          <div class="slider-group">
+            <label for="thrown-shimmer">Shimmer</label>
+            <input
+              type="range"
+              id="thrown-shimmer"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.2"
+              aria-label="Shimmer — material character: 0=raw dark clay matte, 1=pale glazed ceramic glossy"
             />
           </div>
         </div>
