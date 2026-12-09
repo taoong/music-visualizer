@@ -848,6 +848,12 @@ export const DEFAULT_CONFIG = {
   argentArc    : 0.5,  // mid-spread arc
   argentTilt   : 0.5,  // moderate tilt sensitivity
   argentPolish : 0.6,  // slightly polished steel
+
+  // tendril
+  tendrDensity : 0.65, // moderately dense field
+  tendrFlow    : 0.4,  // gentle flow
+  tendrTwist   : 0.75, // mostly tangled spirals
+  tendrGlow    : 0.6,  // moderate bloom
 };
 
 // FFT and decay constants

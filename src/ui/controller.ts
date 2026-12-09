@@ -376,6 +376,7 @@ const ALL_CONTROL_IDS = [
   'tensegrity-controls-group',
   'lucent-controls-group',
   'argent-controls-group',
+  'tendril-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -558,6 +559,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   tensegrity:       { show: ['tensegrity-controls-group'] },
   lucent:           { show: ['lucent-controls-group'] },
   argent:           { show: ['argent-controls-group'] },
+  tendril:          { show: ['tendril-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

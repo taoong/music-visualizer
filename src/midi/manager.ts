@@ -543,6 +543,12 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   argentArc    : 'argent-arc',
   argentTilt   : 'argent-tilt',
   argentPolish : 'argent-polish',
+
+  // tendril
+  tendrDensity : 'tendr-density',
+  tendrFlow    : 'tendr-flow',
+  tendrTwist   : 'tendr-twist',
+  tendrGlow    : 'tendr-glow',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';
