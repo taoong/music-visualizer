@@ -588,6 +588,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'tendr-flow',         key: 'tendrFlow'         },
   { id: 'tendr-twist',        key: 'tendrTwist'        },
   { id: 'tendr-glow',         key: 'tendrGlow'         },
+  { id: 'veld-scale',         key: 'veldScale'         },
+  { id: 'veld-sway',          key: 'veldSway'          },
+  { id: 'veld-palette',       key: 'veldPalette'       },
   ] as const;
 
   for (const { id, key } of configs) {

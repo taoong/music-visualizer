@@ -549,6 +549,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   tendrFlow    : 'tendr-flow',
   tendrTwist   : 'tendr-twist',
   tendrGlow    : 'tendr-glow',
+  // veldt
+  veldScale   : 'veld-scale',
+  veldSway    : 'veld-sway',
+  veldPalette : 'veld-palette',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

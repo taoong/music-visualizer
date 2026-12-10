@@ -854,6 +854,11 @@ export const DEFAULT_CONFIG = {
   tendrFlow    : 0.4,  // gentle flow
   tendrTwist   : 0.75, // mostly tangled spirals
   tendrGlow    : 0.6,  // moderate bloom
+
+  // veldt
+  veldScale   : 0.5,  // medium-height grass
+  veldSway    : 0.5,  // moderate sway
+  veldPalette : 0.0,  // warm golden sunset
 };
 
 // FFT and decay constants
