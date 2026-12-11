@@ -859,6 +859,11 @@ export const DEFAULT_CONFIG = {
   veldScale   : 0.5,  // medium-height grass
   veldSway    : 0.5,  // moderate sway
   veldPalette : 0.0,  // warm golden sunset
+
+  // akari
+  akariDensity : 0.6,  // moderately dense lantern field
+  akariWarmth  : 0.75, // warm amber glow (Japanese lantern feel)
+  akariDrift   : 0.4,  // gentle drift speed
 };
 
 // FFT and decay constants

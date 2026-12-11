@@ -161,3 +161,4 @@ export { drawFoam, resetFoam, disposeFoam } from './foam';
 // thrown is lazy-only (registry imports direct from './thrown'); no barrel export here
 // tendril is lazy-only (registry imports direct from './tendril'); no barrel export here
 // veldt is lazy-only (registry imports direct from './veldt'); no barrel export here
+// akari is lazy-only (registry imports direct from './akari'); no barrel export here

@@ -591,6 +591,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'veld-scale',         key: 'veldScale'         },
   { id: 'veld-sway',          key: 'veldSway'          },
   { id: 'veld-palette',       key: 'veldPalette'       },
+  { id: 'akari-density',      key: 'akariDensity'      },
+  { id: 'akari-warmth',       key: 'akariWarmth'       },
+  { id: 'akari-drift',        key: 'akariDrift'        },
   ] as const;
 
   for (const { id, key } of configs) {

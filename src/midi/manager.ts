@@ -553,6 +553,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   veldScale   : 'veld-scale',
   veldSway    : 'veld-sway',
   veldPalette : 'veld-palette',
+  // akari
+  akariDensity : 'akari-density',
+  akariWarmth  : 'akari-warmth',
+  akariDrift   : 'akari-drift',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';
