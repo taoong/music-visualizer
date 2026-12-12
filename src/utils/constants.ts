@@ -864,6 +864,11 @@ export const DEFAULT_CONFIG = {
   akariDensity : 0.6,  // moderately dense lantern field
   akariWarmth  : 0.75, // warm amber glow (Japanese lantern feel)
   akariDrift   : 0.4,  // gentle drift speed
+
+  // foundry
+  foundryRank   : 0.5,   // 3 pipes per rank (mid-density)
+  foundryPatina : 0.65,  // leans verdigris for the warm-dark aesthetic
+  foundryGlow   : 0.5,   // moderate inner glow
 };
 
 // FFT and decay constants

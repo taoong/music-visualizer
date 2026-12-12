@@ -557,6 +557,11 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   akariDensity : 'akari-density',
   akariWarmth  : 'akari-warmth',
   akariDrift   : 'akari-drift',
+
+  // foundry
+  foundryRank   : 'foundry-rank',
+  foundryPatina : 'foundry-patina',
+  foundryGlow   : 'foundry-glow',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

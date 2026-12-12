@@ -594,6 +594,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'akari-density',      key: 'akariDensity'      },
   { id: 'akari-warmth',       key: 'akariWarmth'       },
   { id: 'akari-drift',        key: 'akariDrift'        },
+  { id: 'foundry-rank',       key: 'foundryRank'       },
+  { id: 'foundry-patina',     key: 'foundryPatina'     },
+  { id: 'foundry-glow',       key: 'foundryGlow'       },
   ] as const;
 
   for (const { id, key } of configs) {
