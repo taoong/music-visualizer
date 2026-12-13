@@ -869,6 +869,11 @@ export const DEFAULT_CONFIG = {
   foundryRank   : 0.5,   // 3 pipes per rank (mid-density)
   foundryPatina : 0.65,  // leans verdigris for the warm-dark aesthetic
   foundryGlow   : 0.5,   // moderate inner glow
+
+  // heliostat
+  heliostFormation : 0.0,  // start in rectangular grid
+  heliostPrecision : 0.6,  // decent tracking — not perfect, not scattered
+  heliostGlare     : 0.5,  // mid polish
 };
 
 // FFT and decay constants

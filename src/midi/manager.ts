@@ -562,6 +562,11 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   foundryRank   : 'foundry-rank',
   foundryPatina : 'foundry-patina',
   foundryGlow   : 'foundry-glow',
+
+  // heliostat
+  heliostFormation : 'heliost-formation',
+  heliostPrecision : 'heliost-precision',
+  heliostGlare     : 'heliost-glare',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

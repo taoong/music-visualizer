@@ -597,6 +597,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'foundry-rank',       key: 'foundryRank'       },
   { id: 'foundry-patina',     key: 'foundryPatina'     },
   { id: 'foundry-glow',       key: 'foundryGlow'       },
+  { id: 'heliost-formation',  key: 'heliostFormation'  },
+  { id: 'heliost-precision',  key: 'heliostPrecision'  },
+  { id: 'heliost-glare',      key: 'heliostGlare'      },
   ] as const;
 
   for (const { id, key } of configs) {
