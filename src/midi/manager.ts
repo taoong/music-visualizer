@@ -567,6 +567,11 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   heliostFormation : 'heliost-formation',
   heliostPrecision : 'heliost-precision',
   heliostGlare     : 'heliost-glare',
+
+  // opal
+  opalForm    : 'opal-form',
+  opalFire    : 'opal-fire',
+  opalShimmer : 'opal-shimmer',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

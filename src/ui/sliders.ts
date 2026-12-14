@@ -600,6 +600,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'heliost-formation',  key: 'heliostFormation'  },
   { id: 'heliost-precision',  key: 'heliostPrecision'  },
   { id: 'heliost-glare',      key: 'heliostGlare'      },
+  { id: 'opal-form',          key: 'opalForm'          },
+  { id: 'opal-fire',          key: 'opalFire'          },
+  { id: 'opal-shimmer',       key: 'opalShimmer'       },
   ] as const;
 
   for (const { id, key } of configs) {

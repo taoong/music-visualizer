@@ -381,6 +381,7 @@ const ALL_CONTROL_IDS = [
   'akari-controls-group',
   'foundry-controls-group',
   'heliostat-controls-group',
+  'opal-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -568,6 +569,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   akari:            { show: ['akari-controls-group'] },
   foundry:          { show: ['foundry-controls-group'] },
   heliostat:        { show: ['heliostat-controls-group'] },
+  opal:             { show: ['opal-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

@@ -874,6 +874,11 @@ export const DEFAULT_CONFIG = {
   heliostFormation : 0.0,  // start in rectangular grid
   heliostPrecision : 0.6,  // decent tracking — not perfect, not scattered
   heliostGlare     : 0.5,  // mid polish
+
+  // opal
+  opalForm    : 0.5,   // mid-complexity waves
+  opalShimmer : 0.65,  // visible opalescence without being garish
+  opalFire    : 0.5,   // moderate displacement
 };
 
 // FFT and decay constants
