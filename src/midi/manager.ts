@@ -572,6 +572,11 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   opalForm    : 'opal-form',
   opalFire    : 'opal-fire',
   opalShimmer : 'opal-shimmer',
+
+  // datastream
+  datastreamPanels     : 'datastream-panels',
+  datastreamDescent    : 'datastream-descent',
+  datastreamDistortion : 'datastream-distortion',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

@@ -412,6 +412,7 @@
           <option value="foundry">Foundry</option>
           <option value="heliostat">Heliostat</option>
           <option value="opal">Opal</option>
+          <option value="datastream">Datastream</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6574,6 +6575,45 @@
               step="0.01"
               value="0.65"
               aria-label="Shimmer — iridescence intensity: 0=matte milky, 1=full opalescent fire"
+            />
+          </div>
+        </div>
+
+        <div id="datastream-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="datastream-panels">Panels</label>
+            <input
+              type="range"
+              id="datastream-panels"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.4"
+              aria-label="Panels — ring column count 8–40 (structural): 0=sparse 8 panels, 1=dense 40 panels"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="datastream-descent">Descent</label>
+            <input
+              type="range"
+              id="datastream-descent"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.4"
+              aria-label="Descent — camera fall speed: 0=slow drift, 1=fast plunge"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="datastream-distortion">Distortion</label>
+            <input
+              type="range"
+              id="datastream-distortion"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.5"
+              aria-label="Distortion — vertex displacement amplitude: 0=flat scan lines, 1=dramatic rippling panels"
             />
           </div>
         </div>

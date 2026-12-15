@@ -879,6 +879,11 @@ export const DEFAULT_CONFIG = {
   opalForm    : 0.5,   // mid-complexity waves
   opalShimmer : 0.65,  // visible opalescence without being garish
   opalFire    : 0.5,   // moderate displacement
+
+  // datastream
+  datastreamPanels     : 0.4,  // 20 panels — decent ring density without overdraw
+  datastreamDescent    : 0.4,  // moderate fall speed
+  datastreamDistortion : 0.5,  // readable displacement
 };
 
 // FFT and decay constants

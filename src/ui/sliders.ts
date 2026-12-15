@@ -603,6 +603,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'opal-form',          key: 'opalForm'          },
   { id: 'opal-fire',          key: 'opalFire'          },
   { id: 'opal-shimmer',       key: 'opalShimmer'       },
+  { id: 'datastream-panels',      key: 'datastreamPanels'     },
+  { id: 'datastream-descent',     key: 'datastreamDescent'    },
+  { id: 'datastream-distortion',  key: 'datastreamDistortion' },
   ] as const;
 
   for (const { id, key } of configs) {

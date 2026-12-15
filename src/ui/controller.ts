@@ -382,6 +382,7 @@ const ALL_CONTROL_IDS = [
   'foundry-controls-group',
   'heliostat-controls-group',
   'opal-controls-group',
+  'datastream-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -570,6 +571,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   foundry:          { show: ['foundry-controls-group'] },
   heliostat:        { show: ['heliostat-controls-group'] },
   opal:             { show: ['opal-controls-group'] },
+  datastream:       { show: ['datastream-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

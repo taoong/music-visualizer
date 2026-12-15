@@ -327,4 +327,5 @@ export const VIZ_REGISTRY: Record<VizMode, VizEntry> = {
   foundry:          lazyViz(async () => { const { drawFoundry: draw, resetFoundry: reset, disposeFoundry: dispose } = await import('./foundry'); return { draw, reset, dispose }; }, 'z', 'Foundry'),
   heliostat:        lazyViz(async () => { const { drawHeliostat: draw, resetHeliostat: reset, disposeHeliostat: dispose } = await import('./heliostat'); return { draw, reset, dispose }; }, 'F91', 'Heliostat'),
   opal:             lazyViz(async () => { const { drawOpal: draw, resetOpal: reset, disposeOpal: dispose } = await import('./opal'); return { draw, reset, dispose }; }, 'F92', 'Opal'),
+  datastream:       lazyViz(async () => { const { drawDatastream: draw, resetDatastream: reset, disposeDatastream: dispose } = await import('./datastream'); return { draw, reset, dispose }; }, 'F93', 'Datastream'),
 };
