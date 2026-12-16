@@ -606,6 +606,10 @@ export function bindDisplaySliders(): () => void {
   { id: 'datastream-panels',      key: 'datastreamPanels'     },
   { id: 'datastream-descent',     key: 'datastreamDescent'    },
   { id: 'datastream-distortion',  key: 'datastreamDistortion' },
+  // Umbra-specific
+  { id: 'umbra-height',   key: 'umbraHeight'  },
+  { id: 'umbra-scatter',  key: 'umbraScatter' },
+  { id: 'umbra-shadow',   key: 'umbraShadow'  },
   ] as const;
 
   for (const { id, key } of configs) {

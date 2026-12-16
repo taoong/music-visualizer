@@ -577,6 +577,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   datastreamPanels     : 'datastream-panels',
   datastreamDescent    : 'datastream-descent',
   datastreamDistortion : 'datastream-distortion',
+  // umbra
+  umbraHeight  : 'umbra-height',
+  umbraScatter : 'umbra-scatter',
+  umbraShadow  : 'umbra-shadow',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

@@ -884,6 +884,11 @@ export const DEFAULT_CONFIG = {
   datastreamPanels     : 0.4,  // 20 panels — decent ring density without overdraw
   datastreamDescent    : 0.4,  // moderate fall speed
   datastreamDistortion : 0.5,  // readable displacement
+
+  // umbra
+  umbraHeight  : 0.4,  // moderate hover — compact readable shadows
+  umbraScatter : 0.6,  // good audio response without being jittery
+  umbraShadow  : 0.25, // slightly soft shadows with clear edges
 };
 
 // FFT and decay constants
