@@ -581,6 +581,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   umbraHeight  : 'umbra-height',
   umbraScatter : 'umbra-scatter',
   umbraShadow  : 'umbra-shadow',
+  canopyCurl   : 'canopy-curl',
+  canopyChop   : 'canopy-chop',
+  canopyShadow : 'canopy-shadow',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

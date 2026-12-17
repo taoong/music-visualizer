@@ -414,6 +414,7 @@
           <option value="opal">Opal</option>
           <option value="datastream">Datastream</option>
           <option value="umbra">Umbra</option>
+          <option value="canopy">Canopy</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6654,6 +6655,45 @@
               step="0.01"
               value="0.25"
               aria-label="Shadow — spotlight penumbra: 0=razor-sharp crisp shadows, 1=soft diffuse penumbra"
+            />
+          </div>
+        </div>
+
+        <div id="canopy-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="canopy-curl">Curl</label>
+            <input
+              type="range"
+              id="canopy-curl"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.35"
+              aria-label="Curl — ceiling shape (structural): 0=flat plane, 1=cavern vault with drooping edges"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="canopy-chop">Chop</label>
+            <input
+              type="range"
+              id="canopy-chop"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.55"
+              aria-label="Chop — wave amplitude sensitivity: 0=still stone ceiling, 1=heavily rippling surface"
+            />
+          </div>
+          <div class="slider-row">
+            <label for="canopy-shadow">Shadow</label>
+            <input
+              type="range"
+              id="canopy-shadow"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.30"
+              aria-label="Shadow — key-light elevation: 0=raking horizontal (deep dramatic shadows), 1=flatter frontal (even lit)"
             />
           </div>
         </div>

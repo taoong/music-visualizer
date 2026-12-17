@@ -384,6 +384,7 @@ const ALL_CONTROL_IDS = [
   'opal-controls-group',
   'datastream-controls-group',
   'umbra-controls-group',
+  'canopy-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -574,6 +575,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   opal:             { show: ['opal-controls-group'] },
   datastream:       { show: ['datastream-controls-group'] },
   umbra:            { show: ['umbra-controls-group'] },
+  canopy:           { show: ['canopy-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

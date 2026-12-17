@@ -889,6 +889,11 @@ export const DEFAULT_CONFIG = {
   umbraHeight  : 0.4,  // moderate hover — compact readable shadows
   umbraScatter : 0.6,  // good audio response without being jittery
   umbraShadow  : 0.25, // slightly soft shadows with clear edges
+
+  // canopy
+  canopyCurl   : 0.35, // slight vault — interesting depth without full enclosure
+  canopyChop   : 0.55, // moderate wave amplitude — clearly reactive
+  canopyShadow : 0.30, // raking light — strong facet drama
 };
 
 // FFT and decay constants

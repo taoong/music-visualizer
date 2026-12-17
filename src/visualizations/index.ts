@@ -167,3 +167,4 @@ export { drawFoam, resetFoam, disposeFoam } from './foam';
 // opal is lazy-only (registry imports direct from './opal'); no barrel export here
 // datastream is lazy-only (registry imports direct from './datastream'); no barrel export here
 // umbra is lazy-only (registry imports direct from './umbra'); no barrel export here
+// canopy is lazy-only (registry imports direct from './canopy'); no barrel export here

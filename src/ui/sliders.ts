@@ -610,6 +610,10 @@ export function bindDisplaySliders(): () => void {
   { id: 'umbra-height',   key: 'umbraHeight'  },
   { id: 'umbra-scatter',  key: 'umbraScatter' },
   { id: 'umbra-shadow',   key: 'umbraShadow'  },
+  // Canopy-specific
+  { id: 'canopy-curl',    key: 'canopyCurl'   },
+  { id: 'canopy-chop',    key: 'canopyChop'   },
+  { id: 'canopy-shadow',  key: 'canopyShadow' },
   ] as const;
 
   for (const { id, key } of configs) {
