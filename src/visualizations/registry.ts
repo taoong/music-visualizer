@@ -330,4 +330,5 @@ export const VIZ_REGISTRY: Record<VizMode, VizEntry> = {
   datastream:       lazyViz(async () => { const { drawDatastream: draw, resetDatastream: reset, disposeDatastream: dispose } = await import('./datastream'); return { draw, reset, dispose }; }, 'F93', 'Datastream'),
   umbra:            lazyViz(async () => { const { drawUmbra: draw, resetUmbra: reset, disposeUmbra: dispose } = await import('./umbra'); return { draw, reset, dispose }; }, 'F94', 'Umbra'),
   canopy:           lazyViz(async () => { const { drawCanopy: draw, resetCanopy: reset, disposeCanopy: dispose } = await import('./canopy'); return { draw, reset, dispose }; }, 'F95', 'Canopy'),
+  skein:            lazyViz(async () => { const { drawSkein: draw, resetSkein: reset, disposeSkein: dispose } = await import('./skein'); return { draw, reset, dispose }; }, 'F96', 'Skein'),
 };

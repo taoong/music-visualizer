@@ -894,6 +894,10 @@ export const DEFAULT_CONFIG = {
   canopyCurl   : 0.35, // slight vault — interesting depth without full enclosure
   canopyChop   : 0.55, // moderate wave amplitude — clearly reactive
   canopyShadow : 0.30, // raking light — strong facet drama
+  // skein
+  skeinCount   : 0.6,
+  skeinOrder   : 0.55,
+  skeinCamera  : 0.2,
 };
 
 // FFT and decay constants

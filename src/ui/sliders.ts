@@ -614,6 +614,10 @@ export function bindDisplaySliders(): () => void {
   { id: 'canopy-curl',    key: 'canopyCurl'   },
   { id: 'canopy-chop',    key: 'canopyChop'   },
   { id: 'canopy-shadow',  key: 'canopyShadow' },
+  // Skein-specific
+  { id: 'skein-count',    key: 'skeinCount'   },
+  { id: 'skein-order',    key: 'skeinOrder'   },
+  { id: 'skein-camera',   key: 'skeinCamera'  },
   ] as const;
 
   for (const { id, key } of configs) {

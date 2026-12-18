@@ -584,6 +584,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   canopyCurl   : 'canopy-curl',
   canopyChop   : 'canopy-chop',
   canopyShadow : 'canopy-shadow',
+  skeinCount   : 'skein-count',
+  skeinOrder   : 'skein-order',
+  skeinCamera  : 'skein-camera',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';
