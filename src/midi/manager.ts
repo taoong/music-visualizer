@@ -587,6 +587,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   skeinCount   : 'skein-count',
   skeinOrder   : 'skein-order',
   skeinCamera  : 'skein-camera',
+  flipdotGrid  : 'flipdot-grid',
+  flipdotCurve : 'flipdot-curve',
+  flipdotSnap  : 'flipdot-snap',
+  flipdotCamera: 'flipdot-camera',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

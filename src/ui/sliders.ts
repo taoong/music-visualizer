@@ -618,6 +618,11 @@ export function bindDisplaySliders(): () => void {
   { id: 'skein-count',    key: 'skeinCount'   },
   { id: 'skein-order',    key: 'skeinOrder'   },
   { id: 'skein-camera',   key: 'skeinCamera'  },
+  // Flipdot-specific
+  { id: 'flipdot-grid',   key: 'flipdotGrid'  },
+  { id: 'flipdot-curve',  key: 'flipdotCurve' },
+  { id: 'flipdot-snap',   key: 'flipdotSnap'  },
+  { id: 'flipdot-camera', key: 'flipdotCamera'},
   ] as const;
 
   for (const { id, key } of configs) {

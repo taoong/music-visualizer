@@ -898,6 +898,11 @@ export const DEFAULT_CONFIG = {
   skeinCount   : 0.6,
   skeinOrder   : 0.55,
   skeinCamera  : 0.2,
+  // flipdot
+  flipdotGrid  : 0.45,
+  flipdotCurve : 0.3,
+  flipdotSnap  : 0.5,
+  flipdotCamera: 0.25,
 };
 
 // FFT and decay constants

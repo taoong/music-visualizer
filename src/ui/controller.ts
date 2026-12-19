@@ -386,6 +386,7 @@ const ALL_CONTROL_IDS = [
   'umbra-controls-group',
   'canopy-controls-group',
   'skein-controls-group',
+  'flipdot-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -578,6 +579,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   umbra:            { show: ['umbra-controls-group'] },
   canopy:           { show: ['canopy-controls-group'] },
   skein:            { show: ['skein-controls-group'] },
+  flipdot:          { show: ['flipdot-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {
