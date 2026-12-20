@@ -903,6 +903,11 @@ export const DEFAULT_CONFIG = {
   flipdotCurve : 0.3,
   flipdotSnap  : 0.5,
   flipdotCamera: 0.25,
+  // dither
+  ditherForm    : 0.2,
+  ditherCell    : 0.4,
+  ditherWarp    : 0.6,
+  ditherFeedback: 0.5,
 };
 
 // FFT and decay constants

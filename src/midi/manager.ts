@@ -591,6 +591,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   flipdotCurve : 'flipdot-curve',
   flipdotSnap  : 'flipdot-snap',
   flipdotCamera: 'flipdot-camera',
+  ditherForm    : 'dither-form',
+  ditherCell    : 'dither-cell',
+  ditherWarp    : 'dither-warp',
+  ditherFeedback: 'dither-feedback',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

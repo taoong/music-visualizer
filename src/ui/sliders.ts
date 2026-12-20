@@ -623,6 +623,10 @@ export function bindDisplaySliders(): () => void {
   { id: 'flipdot-curve',  key: 'flipdotCurve' },
   { id: 'flipdot-snap',   key: 'flipdotSnap'  },
   { id: 'flipdot-camera', key: 'flipdotCamera'},
+  { id: 'dither-form',     key: 'ditherForm'     },
+  { id: 'dither-cell',     key: 'ditherCell'     },
+  { id: 'dither-warp',     key: 'ditherWarp'     },
+  { id: 'dither-feedback', key: 'ditherFeedback' },
   ] as const;
 
   for (const { id, key } of configs) {
