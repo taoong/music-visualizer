@@ -388,6 +388,7 @@ const ALL_CONTROL_IDS = [
   'skein-controls-group',
   'flipdot-controls-group',
   'dither-controls-group',
+  'reliquary-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -582,6 +583,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   skein:            { show: ['skein-controls-group'] },
   flipdot:          { show: ['flipdot-controls-group'] },
   dither:           { show: ['dither-controls-group'] },
+  reliquary:        { show: ['reliquary-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

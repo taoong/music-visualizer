@@ -908,6 +908,10 @@ export const DEFAULT_CONFIG = {
   ditherCell    : 0.4,
   ditherWarp    : 0.6,
   ditherFeedback: 0.5,
+  // reliquary
+  reliquaryLayers: 0.6,
+  reliquaryWarp  : 0.6,
+  reliquaryCamera: 0.2,
 };
 
 // FFT and decay constants

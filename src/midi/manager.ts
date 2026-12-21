@@ -595,6 +595,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   ditherCell    : 'dither-cell',
   ditherWarp    : 'dither-warp',
   ditherFeedback: 'dither-feedback',
+  reliquaryLayers: 'reliquary-layers',
+  reliquaryWarp  : 'reliquary-warp',
+  reliquaryCamera: 'reliquary-camera',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

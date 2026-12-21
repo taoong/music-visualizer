@@ -627,6 +627,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'dither-cell',     key: 'ditherCell'     },
   { id: 'dither-warp',     key: 'ditherWarp'     },
   { id: 'dither-feedback', key: 'ditherFeedback' },
+  { id: 'reliquary-layers', key: 'reliquaryLayers' },
+  { id: 'reliquary-warp',   key: 'reliquaryWarp'   },
+  { id: 'reliquary-camera', key: 'reliquaryCamera' },
   ] as const;
 
   for (const { id, key } of configs) {
