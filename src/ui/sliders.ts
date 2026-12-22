@@ -630,6 +630,10 @@ export function bindDisplaySliders(): () => void {
   { id: 'reliquary-layers', key: 'reliquaryLayers' },
   { id: 'reliquary-warp',   key: 'reliquaryWarp'   },
   { id: 'reliquary-camera', key: 'reliquaryCamera' },
+  { id: 'lidar-density', key: 'lidarDensity' },
+  { id: 'lidar-relief',  key: 'lidarRelief'  },
+  { id: 'lidar-persist', key: 'lidarPersist' },
+  { id: 'lidar-vantage', key: 'lidarVantage' },
   ] as const;
 
   for (const { id, key } of configs) {

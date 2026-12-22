@@ -598,6 +598,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   reliquaryLayers: 'reliquary-layers',
   reliquaryWarp  : 'reliquary-warp',
   reliquaryCamera: 'reliquary-camera',
+  lidarDensity: 'lidar-density',
+  lidarRelief : 'lidar-relief',
+  lidarPersist: 'lidar-persist',
+  lidarVantage: 'lidar-vantage',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

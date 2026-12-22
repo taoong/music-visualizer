@@ -912,6 +912,11 @@ export const DEFAULT_CONFIG = {
   reliquaryLayers: 0.6,
   reliquaryWarp  : 0.6,
   reliquaryCamera: 0.2,
+  // lidar
+  lidarDensity: 0.7,
+  lidarRelief : 0.6,
+  lidarPersist: 0.5,
+  lidarVantage: 0.25,
 };
 
 // FFT and decay constants

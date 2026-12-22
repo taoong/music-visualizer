@@ -334,4 +334,5 @@ export const VIZ_REGISTRY: Record<VizMode, VizEntry> = {
   flipdot:          lazyViz(async () => { const { drawFlipdot: draw, resetFlipdot: reset, disposeFlipdot: dispose } = await import('./flipdot'); return { draw, reset, dispose }; }, 'F97', 'Flipdot'),
   dither:           lazyViz(async () => { const { drawDither: draw, resetDither: reset, disposeDither: dispose } = await import('./dither'); return { draw, reset, dispose }; }, 'F98', 'Dither'),
   reliquary:        lazyViz(async () => { const { drawReliquary: draw, resetReliquary: reset, disposeReliquary: dispose } = await import('./reliquary'); return { draw, reset, dispose }; }, 'F99', 'Reliquary'),
+  lidar:            lazyViz(async () => { const { drawLidar: draw, resetLidar: reset, disposeLidar: dispose } = await import('./lidar'); return { draw, reset, dispose }; }, 'F100', 'Lidar'),
 };
