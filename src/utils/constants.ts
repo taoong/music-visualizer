@@ -917,6 +917,10 @@ export const DEFAULT_CONFIG = {
   lidarRelief : 0.6,
   lidarPersist: 0.5,
   lidarVantage: 0.25,
+  vesselTurns : 0.4,
+  vesselSway  : 0.6,
+  vesselCamera: 0.1,
+  vesselWarmth: 0.6,
 };
 
 // FFT and decay constants

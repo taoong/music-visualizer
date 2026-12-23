@@ -420,6 +420,7 @@
           <option value="dither">Dither</option>
           <option value="reliquary">Reliquary</option>
           <option value="lidar">Lidar</option>
+          <option value="vessel">Vessel</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6754,6 +6755,25 @@
             <label for="dither-feedback">Feedback</label>
             <input type="range" id="dither-feedback" min="0" max="1" step="0.01" value="0.5" aria-label="Feedback — trail persistence and zoom" />
           </div>
+
+        <div id="vessel-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="vessel-turns">Turns</label>
+            <input type="range" id="vessel-turns" min="0" max="1" step="0.01" value="0.4" aria-label="Turns — helix tightness (structural)" />
+          </div>
+          <div class="slider-row">
+            <label for="vessel-sway">Sway</label>
+            <input type="range" id="vessel-sway" min="0" max="1" step="0.01" value="0.6" aria-label="Sway — audio tread displacement" />
+          </div>
+          <div class="slider-row">
+            <label for="vessel-camera">Camera</label>
+            <input type="range" id="vessel-camera" min="0" max="1" step="0.01" value="0.1" aria-label="Camera — inside shaft, outside orbit, top-down (structural)" />
+          </div>
+          <div class="slider-row">
+            <label for="vessel-warmth">Warmth</label>
+            <input type="range" id="vessel-warmth" min="0" max="1" step="0.01" value="0.6" aria-label="Warmth — light colour temperature" />
+          </div>
+        </div>
 
         <div id="lidar-controls-group" class="controls-group hidden">
           <div class="slider-row">

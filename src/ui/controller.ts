@@ -390,6 +390,7 @@ const ALL_CONTROL_IDS = [
   'dither-controls-group',
   'reliquary-controls-group',
   'lidar-controls-group',
+  'vessel-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -586,6 +587,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   dither:           { show: ['dither-controls-group'] },
   reliquary:        { show: ['reliquary-controls-group'] },
   lidar:            { show: ['lidar-controls-group'] },
+  vessel:           { show: ['vessel-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

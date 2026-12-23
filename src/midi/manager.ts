@@ -602,6 +602,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   lidarRelief : 'lidar-relief',
   lidarPersist: 'lidar-persist',
   lidarVantage: 'lidar-vantage',
+  vesselTurns : 'vessel-turns',
+  vesselSway  : 'vessel-sway',
+  vesselCamera: 'vessel-camera',
+  vesselWarmth: 'vessel-warmth',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

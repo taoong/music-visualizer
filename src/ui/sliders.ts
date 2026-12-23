@@ -634,6 +634,10 @@ export function bindDisplaySliders(): () => void {
   { id: 'lidar-relief',  key: 'lidarRelief'  },
   { id: 'lidar-persist', key: 'lidarPersist' },
   { id: 'lidar-vantage', key: 'lidarVantage' },
+  { id: 'vessel-turns',  key: 'vesselTurns'  },
+  { id: 'vessel-sway',   key: 'vesselSway'   },
+  { id: 'vessel-camera', key: 'vesselCamera' },
+  { id: 'vessel-warmth', key: 'vesselWarmth' },
   ] as const;
 
   for (const { id, key } of configs) {
