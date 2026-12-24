@@ -606,6 +606,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   vesselSway  : 'vessel-sway',
   vesselCamera: 'vessel-camera',
   vesselWarmth: 'vessel-warmth',
+  vaultProfile: 'vault-profile',
+  vaultPace   : 'vault-pace',
+  vaultWarmth : 'vault-warmth',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

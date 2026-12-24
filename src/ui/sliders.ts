@@ -638,6 +638,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'vessel-sway',   key: 'vesselSway'   },
   { id: 'vessel-camera', key: 'vesselCamera' },
   { id: 'vessel-warmth', key: 'vesselWarmth' },
+  { id: 'vault-profile', key: 'vaultProfile' },
+  { id: 'vault-pace',    key: 'vaultPace'    },
+  { id: 'vault-warmth',  key: 'vaultWarmth'  },
   ] as const;
 
   for (const { id, key } of configs) {

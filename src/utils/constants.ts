@@ -921,6 +921,9 @@ export const DEFAULT_CONFIG = {
   vesselSway  : 0.6,
   vesselCamera: 0.1,
   vesselWarmth: 0.6,
+  vaultProfile: 0.3,
+  vaultPace: 0.5,
+  vaultWarmth: 0.6,
 };
 
 // FFT and decay constants
