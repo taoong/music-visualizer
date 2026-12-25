@@ -609,6 +609,9 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   vaultProfile: 'vault-profile',
   vaultPace   : 'vault-pace',
   vaultWarmth : 'vault-warmth',
+  pleatCrease : 'pleat-crease',
+  pleatDepth  : 'pleat-depth',
+  pleatCamera : 'pleat-camera',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

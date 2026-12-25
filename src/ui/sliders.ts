@@ -641,6 +641,9 @@ export function bindDisplaySliders(): () => void {
   { id: 'vault-profile', key: 'vaultProfile' },
   { id: 'vault-pace',    key: 'vaultPace'    },
   { id: 'vault-warmth',  key: 'vaultWarmth'  },
+  { id: 'pleat-crease',  key: 'pleatCrease'  },
+  { id: 'pleat-depth',   key: 'pleatDepth'   },
+  { id: 'pleat-camera',  key: 'pleatCamera'  },
   ] as const;
 
   for (const { id, key } of configs) {

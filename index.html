@@ -422,6 +422,7 @@
           <option value="lidar">Lidar</option>
           <option value="vessel">Vessel</option>
           <option value="vault">Vault</option>
+          <option value="pleat">Pleat</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6769,6 +6770,21 @@
           <div class="slider-row">
             <label for="vault-warmth">Warmth</label>
             <input type="range" id="vault-warmth" min="0" max="1" step="0.01" value="0.6" aria-label="Warmth — light colour temperature" />
+          </div>
+        </div>
+
+        <div id="pleat-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="pleat-crease">Crease</label>
+            <input type="range" id="pleat-crease" min="0" max="1" step="0.01" value="0.2" aria-label="Crease — fold pattern, accordion to herringbone to egg-box (structural)" />
+          </div>
+          <div class="slider-row">
+            <label for="pleat-depth">Depth</label>
+            <input type="range" id="pleat-depth" min="0" max="1" step="0.01" value="0.6" aria-label="Depth — fold amplitude" />
+          </div>
+          <div class="slider-row">
+            <label for="pleat-camera">Camera</label>
+            <input type="range" id="pleat-camera" min="0" max="1" step="0.01" value="0.1" aria-label="Camera — isometric, low raking, top-down, auto-cut (structural)" />
           </div>
         </div>
 

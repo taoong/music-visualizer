@@ -392,6 +392,7 @@ const ALL_CONTROL_IDS = [
   'lidar-controls-group',
   'vessel-controls-group',
   'vault-controls-group',
+  'pleat-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -590,6 +591,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   lidar:            { show: ['lidar-controls-group'] },
   vessel:           { show: ['vessel-controls-group'] },
   vault:            { show: ['vault-controls-group'] },
+  pleat:            { show: ['pleat-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

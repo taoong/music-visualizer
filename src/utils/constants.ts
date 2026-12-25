@@ -924,6 +924,9 @@ export const DEFAULT_CONFIG = {
   vaultProfile: 0.3,
   vaultPace: 0.5,
   vaultWarmth: 0.6,
+  pleatCrease: 0.2,
+  pleatDepth: 0.6,
+  pleatCamera: 0.1,
 };
 
 // FFT and decay constants

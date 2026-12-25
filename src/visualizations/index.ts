@@ -171,6 +171,7 @@ export { drawFoam, resetFoam, disposeFoam } from './foam';
 // skein is lazy-only (registry imports direct from './skein'); no barrel export here
 // flipdot is lazy-only (registry imports direct from './flipdot'); no barrel export here
 // vessel is lazy-only (registry imports direct from './vessel'); no barrel export here
+// pleat is lazy-only (registry imports direct from './pleat'); no barrel export here
 // vault is lazy-only (registry imports direct from './vault'); no barrel export here
 // lidar is lazy-only (registry imports direct from './lidar'); no barrel export here
 // reliquary is lazy-only (registry imports direct from './reliquary'); no barrel export here
