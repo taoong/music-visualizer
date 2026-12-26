@@ -927,6 +927,10 @@ export const DEFAULT_CONFIG = {
   pleatCrease: 0.2,
   pleatDepth: 0.6,
   pleatCamera: 0.1,
+  endlessFacets: 0.5,
+  endlessColonnade: 0,
+  endlessTwist: 0.3,
+  endlessClimb: 0.5,
 };
 
 // FFT and decay constants

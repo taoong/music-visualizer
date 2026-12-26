@@ -393,6 +393,7 @@ const ALL_CONTROL_IDS = [
   'vessel-controls-group',
   'vault-controls-group',
   'pleat-controls-group',
+  'endless-controls-group',
 ] as const;
 
 type LabelOverrides = { intensity?: string; rotation?: string; decayRate?: string };
@@ -592,6 +593,7 @@ const VIZ_CONTROLS: Record<VizMode, VizControlsConfig> = {
   vessel:           { show: ['vessel-controls-group'] },
   vault:            { show: ['vault-controls-group'] },
   pleat:            { show: ['pleat-controls-group'] },
+  endless:          { show: ['endless-controls-group'] },
 };
 
 function bindVizNameTag(): () => void {

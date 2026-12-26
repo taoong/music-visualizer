@@ -612,6 +612,10 @@ const CONFIG_TO_SLIDER: Record<keyof Config, string> = {
   pleatCrease : 'pleat-crease',
   pleatDepth  : 'pleat-depth',
   pleatCamera : 'pleat-camera',
+  endlessFacets    : 'endless-facets',
+  endlessColonnade : 'endless-colonnade',
+  endlessTwist     : 'endless-twist',
+  endlessClimb     : 'endless-climb',
 };
 
 type MidiStatus = 'unsupported' | 'denied' | 'no-devices' | 'connected';

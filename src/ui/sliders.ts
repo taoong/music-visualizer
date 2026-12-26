@@ -644,6 +644,10 @@ export function bindDisplaySliders(): () => void {
   { id: 'pleat-crease',  key: 'pleatCrease'  },
   { id: 'pleat-depth',   key: 'pleatDepth'   },
   { id: 'pleat-camera',  key: 'pleatCamera'  },
+  { id: 'endless-facets',    key: 'endlessFacets'    },
+  { id: 'endless-colonnade', key: 'endlessColonnade' },
+  { id: 'endless-twist',     key: 'endlessTwist'     },
+  { id: 'endless-climb',     key: 'endlessClimb'     },
   ] as const;
 
   for (const { id, key } of configs) {

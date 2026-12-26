@@ -423,6 +423,7 @@
           <option value="vessel">Vessel</option>
           <option value="vault">Vault</option>
           <option value="pleat">Pleat</option>
+          <option value="endless">Endless</option>
         </select>
         <div class="slider-group hidden" id="text-input-group">
           <label for="viz-text-input">Display Text</label>
@@ -6770,6 +6771,25 @@
           <div class="slider-row">
             <label for="vault-warmth">Warmth</label>
             <input type="range" id="vault-warmth" min="0" max="1" step="0.01" value="0.6" aria-label="Warmth — light colour temperature" />
+          </div>
+        </div>
+
+        <div id="endless-controls-group" class="controls-group hidden">
+          <div class="slider-row">
+            <label for="endless-facets">Facets</label>
+            <input type="range" id="endless-facets" min="0" max="1" step="0.01" value="0.5" aria-label="Facets — sides per module, 3 to 8 (structural)" />
+          </div>
+          <div class="slider-row">
+            <label for="endless-colonnade">Colonnade</label>
+            <input type="range" id="endless-colonnade" min="0" max="1" step="0.01" value="0" aria-label="Colonnade — number of columns, 1 to 5 (structural)" />
+          </div>
+          <div class="slider-row">
+            <label for="endless-twist">Twist</label>
+            <input type="range" id="endless-twist" min="0" max="1" step="0.01" value="0.3" aria-label="Twist — module-to-module rotation" />
+          </div>
+          <div class="slider-row">
+            <label for="endless-climb">Climb</label>
+            <input type="range" id="endless-climb" min="0" max="1" step="0.01" value="0.5" aria-label="Climb — ascent speed" />
           </div>
         </div>
 
